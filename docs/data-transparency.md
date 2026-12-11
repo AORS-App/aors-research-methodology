@@ -64,3 +64,14 @@ Potential limitations include:
 - Insufficient historical depth.
 
 Missing data must not be silently treated as zero or as evidence that an event did not occur.
+---
+
+## Official AORS Links
+
+- **AORS Website:** https://aorsapp.com/
+- **AORS Research Platform:** https://aors.aorsapp.com/
+- **GitHub — Research Methodology:** https://github.com/AORS-App/aors-research-methodology
+
+---
+
+**AORS App**
