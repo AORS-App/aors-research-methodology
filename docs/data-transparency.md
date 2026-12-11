@@ -63,4 +63,4 @@ Potential limitations include:
 - Source interruptions.
 - Insufficient historical depth.
 
-Missing data must not be silently treated as zero or as evidence that an event
+Missing data must not be silently treated as zero or as evidence that an event did not occur.
